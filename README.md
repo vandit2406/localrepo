@@ -1,2 +1,2 @@
 # this is a local repo 
-# author - vandit 
+# author - git vandit 
